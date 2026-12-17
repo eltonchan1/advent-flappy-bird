@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://7yar4hqh5vwv"]
+
+[ext_resource type="Script" uid="uid://7pf5ehx8hdie" path="res://ornament.gd" id="1_jf7or"]
+[ext_resource type="Texture2D" uid="uid://eewjdbei6ymh" path="res://ornament.png" id="2_jf7or"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_n1se6"]
+radius = 32.0
+
+[node name="ornament" type="Area2D" unique_id=1584052521]
+script = ExtResource("1_jf7or")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=675667202]
+position = Vector2(-9.536743e-07, 9.536743e-07)
+texture = ExtResource("2_jf7or")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=395894042]
+shape = SubResource("CircleShape2D_n1se6")
